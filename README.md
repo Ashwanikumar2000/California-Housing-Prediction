@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #  California Housing Price Prediction 
 
 This project uses Machine Learning to predict median house values in California. It integrates **Python** for data processing/modeling and **MySQL** for structured data storage and reporting.
@@ -26,3 +27,7 @@ The model was tested on a 20% "unseen" data split with the following results:
 - `housing.csv`: Raw dataset.
 - `final_prediction_results.csv`: Final output with actual vs. predicted prices.
 - `correlation_plot.png`: Heatmap showing feature relationships.
+=======
+# California-Housing-Prediction
+End-to-end Machine Learning pipeline using Random Forest to predict California housing prices, featuring a Python-to-MySQL database integration.
+>>>>>>> 2e0559560a7e0feb0c8d3cb02a3fc023c2f1a541
